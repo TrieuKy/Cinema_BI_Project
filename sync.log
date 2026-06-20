@@ -1,0 +1,69 @@
+2026-06-26 11:38:16,304 [INFO] 🚀 Khởi động Cinema BI Sync Service
+2026-06-26 11:38:16,305 [INFO] ==================================================
+2026-06-26 11:38:16,305 [INFO] 🔄 Bắt đầu sync lúc 2026-06-26 11:38:16
+2026-06-26 11:38:16,305 [ERROR] ❌ Sync thất bại: [Errno 2] No such file or directory: 'credentials.json'
+2026-06-26 11:38:16,306 [INFO] ==================================================
+2026-06-26 11:38:16,329 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 11:38:16,330 [INFO] ⏰ Scheduler đã khởi động — sync mỗi 30 phút
+2026-06-26 11:38:16,339 [INFO]    Nhấn Ctrl+C để dừng
+2026-06-26 11:38:16,340 [INFO] Added job "Google Sheets → PostgreSQL Sync" to job store "default"
+2026-06-26 11:38:16,341 [INFO] Scheduler started
+2026-06-26 11:39:38,499 [INFO] 🛑 Đã dừng sync service
+2026-06-26 11:40:02,395 [INFO] 🚀 Khởi động Cinema BI Sync Service
+2026-06-26 11:40:02,395 [INFO] ==================================================
+2026-06-26 11:40:02,395 [INFO] 🔄 Bắt đầu sync lúc 2026-06-26 11:40:02
+2026-06-26 11:40:02,396 [ERROR] ❌ Sync thất bại: [Errno 2] No such file or directory: 'credentials.json'
+2026-06-26 11:40:02,396 [INFO] ==================================================
+2026-06-26 11:40:02,400 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 11:40:02,400 [INFO] ⏰ Scheduler đã khởi động — sync mỗi 30 phút
+2026-06-26 11:40:02,401 [INFO]    Nhấn Ctrl+C để dừng
+2026-06-26 11:40:02,401 [INFO] Added job "Google Sheets → PostgreSQL Sync" to job store "default"
+2026-06-26 11:40:02,401 [INFO] Scheduler started
+2026-06-26 11:40:35,429 [INFO] 🛑 Đã dừng sync service
+2026-06-26 12:03:04,074 [INFO] 🚀 Khởi động Cinema BI Sync Service
+2026-06-26 12:03:04,075 [INFO] ==================================================
+2026-06-26 12:03:04,075 [INFO] 🔄 Bắt đầu sync lúc 2026-06-26 12:03:04
+2026-06-26 12:03:10,238 [INFO] ✅ Kết nối Google Sheets thành công: Cinema BI Data
+2026-06-26 12:03:11,688 [INFO] 📖 Đọc 'fact_daily_sales': 2 dòng
+2026-06-26 12:03:11,728 [ERROR] ❌ Sync thất bại: The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().
+2026-06-26 12:03:11,728 [INFO] ==================================================
+2026-06-26 12:03:11,740 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 12:03:11,740 [INFO] ⏰ Scheduler đã khởi động — sync mỗi 30 phút
+2026-06-26 12:03:11,740 [INFO]    Nhấn Ctrl+C để dừng
+2026-06-26 12:03:11,741 [INFO] Added job "Google Sheets → PostgreSQL Sync" to job store "default"
+2026-06-26 12:03:11,741 [INFO] Scheduler started
+2026-06-26 12:04:37,026 [INFO] 🛑 Đã dừng sync service
+2026-06-26 12:04:40,546 [INFO] 🚀 Khởi động Cinema BI Sync Service
+2026-06-26 12:04:40,546 [INFO] ==================================================
+2026-06-26 12:04:40,547 [INFO] 🔄 Bắt đầu sync lúc 2026-06-26 12:04:40
+2026-06-26 12:04:42,039 [INFO] ✅ Kết nối Google Sheets thành công: Cinema BI Data
+2026-06-26 12:04:43,045 [INFO] 📖 Đọc 'fact_daily_sales': 2 dòng
+2026-06-26 12:04:43,251 [INFO] ✅ Load thành công 2 dòng vào staging_daily_sales
+2026-06-26 12:04:44,130 [ERROR] ❌ Lỗi đọc sheet 'dim_movie_update': the header row in the worksheet contains duplicates: ['ngon_ngu ']To manually set the header row, use the `expected_headers` parameter of `get_all_records()`
+2026-06-26 12:04:45,079 [INFO] 📖 Đọc 'config': 2 dòng
+2026-06-26 12:04:45,080 [INFO] 📋 Config: alert threshold = 40.0%
+2026-06-26 12:04:45,081 [INFO] ✅ Sync hoàn tất: 2 fact rows, 0 movies updated
+2026-06-26 12:04:45,081 [INFO] ==================================================
+2026-06-26 12:04:45,096 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 12:04:45,096 [INFO] ⏰ Scheduler đã khởi động — sync mỗi 30 phút
+2026-06-26 12:04:45,096 [INFO]    Nhấn Ctrl+C để dừng
+2026-06-26 12:04:45,097 [INFO] Added job "Google Sheets → PostgreSQL Sync" to job store "default"
+2026-06-26 12:04:45,097 [INFO] Scheduler started
+2026-06-26 12:05:53,660 [INFO] 🛑 Đã dừng sync service
+2026-06-26 12:05:55,936 [INFO] 🚀 Khởi động Cinema BI Sync Service
+2026-06-26 12:05:55,936 [INFO] ==================================================
+2026-06-26 12:05:55,936 [INFO] 🔄 Bắt đầu sync lúc 2026-06-26 12:05:55
+2026-06-26 12:05:57,261 [INFO] ✅ Kết nối Google Sheets thành công: Cinema BI Data
+2026-06-26 12:05:58,047 [INFO] 📖 Đọc 'fact_daily_sales': 2 dòng
+2026-06-26 12:05:58,267 [INFO] ✅ Load thành công 2 dòng vào staging_daily_sales
+2026-06-26 12:05:59,037 [INFO] 📖 Đọc 'dim_movie_update': 0 dòng
+2026-06-26 12:05:59,752 [INFO] 📖 Đọc 'config': 2 dòng
+2026-06-26 12:05:59,753 [INFO] 📋 Config: alert threshold = 40.0%
+2026-06-26 12:05:59,754 [INFO] ✅ Sync hoàn tất: 2 fact rows, 0 movies updated
+2026-06-26 12:05:59,754 [INFO] ==================================================
+2026-06-26 12:05:59,767 [INFO] Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-26 12:05:59,767 [INFO] ⏰ Scheduler đã khởi động — sync mỗi 30 phút
+2026-06-26 12:05:59,767 [INFO]    Nhấn Ctrl+C để dừng
+2026-06-26 12:05:59,768 [INFO] Added job "Google Sheets → PostgreSQL Sync" to job store "default"
+2026-06-26 12:05:59,768 [INFO] Scheduler started
+2026-06-26 12:06:50,145 [INFO] 🛑 Đã dừng sync service
